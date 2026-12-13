@@ -1,4 +1,5 @@
 import uvicorn
+
 from app.config import APP_HOST, APP_PORT, DEBUG
 
 if __name__ == "__main__":
